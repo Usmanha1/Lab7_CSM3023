@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<!--
+Click nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-default.txt to change this license
+Click nbfs://nbhost/SystemFileSystem/Templates/JSP_Servlet/Html.html to edit this template
+-->
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Student Login</title>
+</head>
+<body>
+
+    <h2>Student Login</h2>
+    
+    <form action="UserServlet" method="POST">
+        <!-- Hidden parameter to guide the servlet action -->
+        <input type="hidden" name="action" value="login">
+        
+        <label>Matric No:</label>
+        <input type="text" name="matricNo" required><br><br>
+        
+        <label>Password:</label>
+        <input type="password" name="password" required><br><br>
+        
+        <input type="submit" value="Login">
+    </form>
+
+</body>
+</html>

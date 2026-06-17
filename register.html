@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<!--
+Click nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-default.txt to change this license
+Click nbfs://nbhost/SystemFileSystem/Templates/JSP_Servlet/Html.html to edit this template
+-->
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Student Registration</title>
+</head>
+<body>
+
+    <h2>Register New Student</h2>
+    
+    <form action="UserServlet" method="POST" enctype="multipart/form-data">
+        <!-- Hidden parameter to guide the servlet action -->
+        <input type="hidden" name="action" value="register">
+        
+        <label>Matric No:</label>
+        <input type="text" name="matricNo" required><br><br>
+        
+        <label>Full Name:</label>
+        <input type="text" name="fullname" required><br><br>
+        
+        <label>Password:</label>
+        <input type="password" name="password" required><br><br>
+        
+        <label>Profile Picture:</label>
+        <input type="file" name="profileImage" accept="image/*" required><br><br>
+        
+        <input type="submit" value="Register">
+    </form>
+
+</body>
+</html>
